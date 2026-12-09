@@ -1,0 +1,7 @@
+name = "MarxValue"
+version = "0.1.0"
+defaultTargets = ["MarxValue"]
+
+# Marx's theory of value: core-library Lean 4 only, no Mathlib (README.md)
+[[lean_lib]]
+name = "MarxValue"
